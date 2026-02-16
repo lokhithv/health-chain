@@ -1,0 +1,12 @@
+{
+  "expected_text": "MEDICAL REPORT\nDate of Examination: October 29, 2025\nPatient Name: John Andrew Doe\nPatient ID: DOC-123456\nDate of Birth: January 15, 1985\nAge: 40 years\nGender: Male\nPHYSICIAN INFORMATION:\nProvider Name: HealthCare Clinic\nPhysician: Dr. Sarah Johnson, MD\nLicense Number: MD-456789\nContact: +1-555-0123\nEXAMINATION DETAILS:\nType of Examination: Complete Physical Checkup\nDuration: 45 minutes\nVital Signs:\nBlood Pressure: 120/80 mmHg\nHeart Rate: 72 bpm\nTemperature: 98.6\u00b0F\nRespiratory Rate: 16 breaths/min\nFINDINGS:\nGeneral Health Status: Excellent\nDiagnosis: Patient is in good health\nRecommendations: Continue current lifestyle\nSERVICES PROVIDED:\nBlood Work Analysis: $200.00\nPhysical Examination: $150.00\nConsultation: $300.00\nLab Processing: $100.00\nReport Generation: $50.00\nTOTAL AMOUNT DUE: $800.00\nPayment Status: Pending",
+  "document_type": "medical_report",
+  "created": "2025-10-29",
+  "key_fields": {
+    "patient_name": "John Andrew Doe",
+    "patient_id": "DOC-123456",
+    "provider": "HealthCare Clinic",
+    "total_amount": "$800.00",
+    "date": "October 29, 2025"
+  }
+}

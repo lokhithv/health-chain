@@ -1,0 +1,26 @@
+# OCR Testing Requirements
+# Install these to test OCR algorithms independently
+
+# Base dependencies (already in requirements.txt)
+Pillow>=10.2.0
+
+# OCR Engines - Install at least ONE:
+
+# ============================================================================
+# RECOMMENDED: PaddleOCR (Fast, accurate, no system dependencies)
+# ============================================================================
+paddlepaddle>=2.5.0  # Required core dependency for PaddleOCR
+paddleocr>=3.3.0
+
+# Alternative OCR Engines:
+# easyocr>=1.7.1         # Easy to use, good accuracy
+# pytesseract>=0.3.10    # Tesseract wrapper (requires separate Tesseract binary)
+
+# For image processing and analysis
+opencv-python>=4.8.0
+scikit-image>=0.23.0
+imagehash>=4.3.1
+
+# Optional: For better performance
+# numpy>=1.24.0
+# torch>=2.0.0  # GPU support (optional, large download)

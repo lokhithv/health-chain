@@ -1,0 +1,19 @@
+{
+  "name": "healthchain-platform",
+  "version": "1.0.0",
+  "description": "HealthChain - Blockchain-based Health Insurance Platform",
+  "scripts": {
+    "sync-contracts": "node sync-contracts.js",
+    "deploy-and-sync": "cd blockchain-backend && npm run deploy:local && cd .. && npm run sync-contracts",
+    "smoke-test": "node smoke-test.js",
+    "test:config": "node smoke-test.js --test config",
+    "test:consent": "node smoke-test.js --test consent",
+    "test:services": "node smoke-test.js --test services",
+    "setup:dev": "npm run smoke-test && npm run sync-contracts",
+    "start:dev": "npm run setup:dev && npm run start:all",
+    "start:all": "concurrently \"cd blockchain-backend && npm run node\" \"cd fitness-api-service && npm start\" \"cd healthchain-frontend && npm run dev\""
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
